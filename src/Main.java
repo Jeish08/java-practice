@@ -11,6 +11,5 @@ public class Main {
         d1.eat();
         d1.fly();
         d2.eat();
-        d2.fly();
     }
 }
